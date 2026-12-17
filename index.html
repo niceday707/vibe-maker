@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>말로 만드는 교사 제작소</title>
+<meta name="description" content="영화 리뷰 영상, 결·보강 시스템, 모션그래픽과 발표 자료를 AI와 함께 만든 과정을 따라 하는 안내서">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <b>교사 제작소</b>
+  <div class="links">
+    <a href="#movie">1 영화 리뷰</a><a href="#cover">2 결·보강</a><a href="#media">3 영상·PPT</a><a href="#common">4 공통 원리</a>
+  </div>
+  <div class="prog" title="체크한 항목 비율"><span>진행</span><i><span id="bar"></span></i><span id="pct">0%</span></div>
+  <button id="presentBtn" class="pill" type="button">발표 모드</button>
+</div></nav>
+
+<main>
+<header class="hero" id="top"><div class="wrap"><div class="stop">
+  <h1>코드는 AI가 쓰고,<br>기준은 교사가 정한다</h1>
+  <p class="lead">영화 리뷰 영상, 학교 결·보강 시스템, 모션그래픽과 발표 PPT. 실제로 만들어 쓴 세 가지를 어떤 순서로, 어떤 말로 시켜서 만들었는지 그대로 따라 할 수 있게 정리했습니다.</p>
+  <div class="flow">
+    <a class="node" href="#movie"><span class="t">Claude Code + ElevenLabs + CapCut</span><strong>영화 리뷰 영상</strong><span>대본 작성부터 편집 프로젝트 생성까지</span><span class="out">17~25분 영상 한 편</span></a>
+    <a class="node" href="#cover"><span class="t">Claude Code + Vercel + Railway</span><strong>결·보강 시스템</strong><span>결강 신청, 대체교사 추천, 한글 일지</span><span class="out">학교에서 쓰는 웹사이트</span></a>
+    <a class="node" href="#media"><span class="t">Claude Code + Remotion + Python</span><strong>모션그래픽과 PPT</strong><span>수학 영상 4편과 35장 발표 자료</span><span class="out">mp4 4편 · pptx 1개</span></a>
+    <a class="node big" href="#common"><span class="t">세 작업의 공통점</span><strong>규칙 → 한 단계 → 검산</strong><span>주제가 바뀌어도 그대로 쓰는 방법</span><span class="out">내 첫 프로젝트</span></a>
+  </div>
+  <p class="note keyhint">발표할 때는 오른쪽 위 <b>발표 모드</b>를 누르고 <kbd>←</kbd> <kbd>→</kbd> 로 넘기세요. <kbd>Esc</kbd> 로 나옵니다.</p>
+</div></div></header>
+
+<!-- ===== 1 영화 ===== -->
+<section id="movie"><div class="wrap">
+  <div class="stop">
+    <h2>1. 영화 리뷰 영상 만들기</h2>
+    <p class="sub">해외 리뷰 영상의 흐름에 한국어 나레이션을 입히고, 감정이 터지는 장면은 영화 원래 대사로 들려줍니다. 사람이 하는 일은 대본 확인, 목소리 녹음, 마지막 편집입니다.</p>
+    <div class="steps">
+      <div><em class="me">나</em><b>자료 넣기</b><p>리뷰 영상과 대본, 영화 파일과 자막</p></div>
+      <div><em class="ai">AI</em><b>대본 쓰기</b><p>장면마다 나레이션인지 대사인지 정한 표</p></div>
+      <div><em class="me">나</em><b>대본 확인</b><p>녹음하면 고치기 어려우니 반드시 먼저</p></div>
+      <div><em class="me">나</em><b>목소리·자막</b><p>ElevenLabs로 음성, Vrew로 자막</p></div>
+      <div><em class="pg">프로그램</em><b>싱크·조립</b><p>속도를 계산해 CapCut 프로젝트 생성</p></div>
+      <div><em class="me">나</em><b>마무리</b><p>재생하며 확인하고 내보내기</p></div>
+    </div>
+    <p class="note"><em class="me">나</em> 사람이 판단 &nbsp; <em class="ai">AI</em> 글을 쓰고 고름 &nbsp; <em class="pg">프로그램</em> 계산만 하므로 AI를 부르지 않음</p>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">대본은 글이 아니라 표로 받는다</h3>
+    <p class="sub">한 행이 한 장면입니다. 표로 받아야 프로그램이 그대로 읽어 영상을 조립할 수 있습니다.</p>
+    <div class="scroll"><table>
+      <tr><th>구분</th><th>뜻</th><th>화면</th><th>소리</th></tr>
+      <tr><td><b class="k keep">KEEP</b></td><td>나레이션으로 설명할 장면</td><td>해외 리뷰 영상, 속도 조절</td><td>한국어 나레이션</td></tr>
+      <tr><td><b class="k clip">CLIP</b></td><td>대사로 들려줄 장면</td><td>영화 원본</td><td>영화 원음 + 한국어 자막</td></tr>
+      <tr><td><b class="k cut">CUT</b></td><td>버릴 장면</td><td>없음</td><td>없음</td></tr>
+    </table></div>
+    <div class="track" aria-label="완성 영상의 나레이션과 대사 배치 예시"><i style="flex:14" class="keep">나레이션</i><i style="flex:5" class="clip">대사</i><i style="flex:11" class="keep">나레이션</i><i style="flex:8" class="clip">감정 장면</i><i style="flex:16" class="keep">나레이션</i><i style="flex:4" class="clip">대사</i><i style="flex:13" class="keep">나레이션</i><i style="flex:11" class="clip">결말</i></div>
+    <p class="note">배치 예시입니다. 여러 편을 만들며 정한 기준은 <b>대사 약 30%, 대사 장면은 평균 12초 이상</b>입니다. 3~5초짜리를 흩뿌리면 대사가 나오다 사라지는 느낌이 납니다.</p>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">직접 해 보기: 싱크는 나눗셈이다</h3>
+    <p class="sub">영상 10초에 한국어 설명이 12초라면 영상을 0.83배로 천천히 틀면 됩니다. 프로그램은 이 계산을 모든 장면에 반복합니다.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>장면 하나의 재생 속도</h3>
+        <label class="rg">영상 구간 <output id="oB"></output><input id="rB" type="range" min="4" max="20" step="0.5" value="10"></label>
+        <label class="rg">한국어 나레이션 <output id="oN"></output><input id="rN" type="range" min="4" max="20" step="0.5" value="12"></label>
+        <p class="result"><strong id="spd"></strong><span id="spdMsg"></span></p>
+        <p class="note">0.8~1.2배는 자연스럽고, 0.7배 미만이나 1.3배 초과면 대본을 고칩니다.</p>
+      </div>
+      <div class="card">
+        <h3>대본 글자 수로 영상 길이 예상</h3>
+        <label class="rg">나레이션 글자 수 <output id="oC"></output><input id="rC" type="range" min="3000" max="9000" step="100" value="5000"></label>
+        <p class="result"><strong id="len"></strong><span id="lenMsg"></span></p>
+        <p class="note">실제로 7,785자를 녹음했더니 17분 54초가 나왔습니다. 이 속도로 계산했고, 대사는 전체의 30%로 잡았습니다. 5,000자 안팎이 알맞았습니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">이렇게 시켰다</h3>
+    <div class="grid2" data-prompts="movie"></div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">실제로 막혔던 문제</h3>
+    <div class="scroll"><table>
+      <tr><th>증상</th><th>원인</th><th>해결</th></tr>
+      <tr><td>영상이 나레이션보다 한 문장 늦음</td><td>대사 장면이 차지한 구간을 다음 나레이션이 또 설명함</td><td>그 구간을 앞뒤 나레이션 범위에 포함</td></tr>
+      <tr><td>CapCut이 프로젝트를 열다 멈춤</td><td>조각의 시간이 겹치거나 길이가 0</td><td>앞 조각이 끝난 자리에서 다음 조각 시작, 최소 1프레임 보장</td></tr>
+      <tr><td>뒷부분 자막이 없음</td><td>Vrew가 끝까지 인식하지 못함</td><td>자막 마지막 시각과 음성 길이를 비교</td></tr>
+      <tr><td>영상이 너무 김</td><td>대본이 7,785자</td><td>녹음 전에 글자 수부터 보고받기</td></tr>
+    </table></div>
+    <div class="warn"><b>저작권을 먼저 확인하세요.</b> 영화 본편과 해외 리뷰 영상은 남의 저작물입니다. 출처를 적는 것만으로 허락이 되지는 않습니다. 수업에서 따라 할 때는 직접 찍은 영상이나 이용이 허락된 자료를 쓰는 편이 안전합니다.</div>
+    <div class="check" data-check="movie" data-title="1단계 체크" data-items="내 영상 주제와 자료 4가지 정하기|대본을 표(KEEP·CLIP·CUT)로 받기|녹음 전에 대본을 소리 내어 읽기|재생 속도가 벗어난 장면 고치기"></div>
+  </div>
+</div></section>
+
+<!-- ===== 2 결보강 ===== -->
+<section id="cover" class="alt"><div class="wrap">
+  <div class="stop">
+    <h2>2. 결·보강 시스템 만들기</h2>
+    <p class="sub">교사가 결강을 신청하면 서버가 시간표를 대조해 대체교사를 추천하고, 사람이 고른 결과로 한글 일지를 만듭니다. 추천은 AI가 아니라 정해진 규칙이 합니다. 그래서 왜 추천됐는지 설명할 수 있습니다.</p>
+    <div class="pipe">
+      <div><b>결강 신청</b><p>교사·날짜·교시 선택</p></div>
+      <div><b>시간표 대조</b><p>그 시간 빈 교사 찾기</p></div>
+      <div><b>우선순위 추천</b><p>교체 → 대강 → 자율</p></div>
+      <div><b>사람이 결정</b><p>최종 배정 확정</p></div>
+      <div><b>일지 완성</b><p>HWPX 내려받기</p></div>
+    </div>
+    <div class="grid3 rules">
+      <div class="card"><h3><span class="dotk sw"></span>1순위 수업교체</h3><p>같은 반을 가르치는 교사와 시간을 맞바꿉니다. 학생 구성이 다른 선택과목은 교체할 수 없습니다.</p></div>
+      <div class="card"><h3><span class="dotk sb"></span>2순위 대강수업</h3><p>교체가 안 되면 같은 교육팀 교사가 대신 수업합니다.</p></div>
+      <div class="card"><h3><span class="dotk st"></span>3순위 자율학습</h3><p>둘 다 안 되면 다른 교육팀 교사가 감독합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">직접 해 보기: 수업 칸을 눌러 결강 내기</h3>
+    <p class="sub">누른 수업의 교사가 그날 하루 결강이라고 보고, 다른 날 수업과 교체할 수 있는지부터 찾습니다. 수요일 4교시는 선택과목입니다.</p>
+    <div class="sim">
+      <div class="card"><div class="scroll"><table id="tt"></table></div><p class="note">가상의 교사와 시간표입니다.</p></div>
+      <div class="card" id="simOut" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">코드보다 먼저, 규칙 파일</h3>
+    <p class="sub">프로젝트 폴더에 CLAUDE.md를 두면 Claude Code가 시작할 때마다 읽습니다. “적당한 선생님을 추천해줘” 대신 순서, 조건, 예외를 씁니다.</p>
+    <div class="grid2">
+      <div data-prompts="rules"></div>
+      <div class="card">
+        <h3>먼저 모을 학교 자료</h3>
+        <ul class="plain">
+          <li><b>전체 시간표 엑셀</b> 없으면 시작할 수 없습니다</li>
+          <li><b>교육팀별 교사·교과 명단</b> 대강수업 후보를 찾습니다</li>
+          <li><b>수업교체 검색기 엑셀</b> 없으면 시간표로 계산하게 합니다</li>
+          <li><b>결보강일지 한글 양식</b> 문서를 자동으로 채웁니다</li>
+          <li><b>지난 일지 2~3건</b> 결과가 맞는지 검산합니다</li>
+        </ul>
+        <p class="wow">외부 AI에 올리기 전에 교사 이름은 가명으로 바꾸고, 학교 개인정보 담당자에게 확인합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">8단계로 만들기</h3>
+    <p class="sub">한 단계가 실제로 동작하는 것을 눈으로 본 뒤 다음으로 넘어갑니다. 단계를 누르면 프롬프트와 확인할 것이 나옵니다.</p>
+    <div class="tabs" id="stepTabs" role="tablist"></div>
+    <div id="stepBody"></div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">배포하고, 공개 전에 점검하기</h3>
+    <div class="grid2">
+      <div class="card">
+        <h3>어디에 올라가나</h3>
+        <div class="deploy"><div><b>GitHub</b><span>코드 보관, 비공개 저장소</span></div><div><b>Vercel</b><span>선생님이 보는 화면</span></div><div><b>Railway</b><span>추천을 계산하는 서버와 데이터베이스</span></div></div>
+        <p>GitHub에 올리면 나머지 둘이 자동으로 새 버전을 배포합니다.</p>
+        <p class="wow">첫 배포부터 다섯 달 동안 95번 저장했고, 절반 가까이가 오류 수정이었습니다. 고치는 것이 정상적인 과정입니다.</p>
+      </div>
+      <div class="card">
+        <h3>실제로 막혔던 문제</h3>
+        <div class="scroll"><table class="tight">
+          <tr><th>증상</th><th>해결</th></tr>
+          <tr><td>재배포하면 데이터가 사라짐</td><td>서버 안 파일 대신 PostgreSQL에 저장</td></tr>
+          <tr><td>서버가 한글 양식을 못 찾음</td><td>양식 파일 이름을 영문으로</td></tr>
+          <tr><td>한글 문서 글자가 겹침</td><td>줄 배치 정보를 초기화</td></tr>
+          <tr><td>없어진 수업으로 교체 추천</td><td>추천 직전에 현재 시간표와 대조</td></tr>
+        </table></div>
+      </div>
+    </div>
+    <div class="warn"><b>주소를 모르면 안전하다고 보지 마세요.</b> 로그인 검사는 화면이 아니라 서버에서 해야 합니다. 다른 학교와 나눌 때도 저장소를 그대로 공개하지 않습니다. 파일을 지워도 이전 이력에 교사 정보가 남기 때문입니다.</div>
+    <div class="check" data-check="cover" data-title="2단계 체크" data-items="우리 학교 보강 규칙을 순서·조건·예외로 쓰기|가명 처리한 시간표 준비하기|교사 3명의 시간표를 원본과 대조하기|지난 일지 3건으로 추천 결과 검산하기|로그아웃 상태에서 API가 막히는지 확인하기"></div>
+  </div>
+</div></section>
+
+<!-- ===== 3 영상 PPT ===== -->
+<section id="media"><div class="wrap">
+  <div class="stop">
+    <h2>3. 모션그래픽과 PPT 만들기</h2>
+    <p class="sub">수학교육 나눔 한마당 발표를 위해 영상 4편과 35장짜리 PPT를 만들었습니다. 아래는 그중 세 편입니다.</p>
+    <div class="grid3 vids">
+      <figure><video controls preload="none" playsinline poster="media/log.jpg" src="media/log.mp4"></video><figcaption><b>로그는 이렇게 태어났다</b><span>3분 49초 · 음성과 자막</span></figcaption></figure>
+      <figure><video controls preload="none" playsinline poster="media/map27.jpg" src="media/map27.mp4"></video><figcaption><b>27가지 한 수와 기출 지도</b><span>1분 15초 · 데이터를 그림으로</span></figcaption></figure>
+      <figure><video controls preload="none" playsinline poster="media/gamelab.jpg" src="media/gamelab.mp4"></video><figcaption><b>수학괴짜 게임랩</b><span>1분 34초 · 게임 화면 녹화</span></figcaption></figure>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">좋은 영상에서 구조를 배우고, 내 이야기를 담는다</h3>
+    <div class="steps">
+      <div><em class="me">나</em><b>자료 모으기</b><p>잘된 영상, 논문, 기사에서 구조 찾기</p></div>
+      <div><em class="ai">AI</em><b>출처 장부</b><p>숫자마다 근거를 적고 원전과 대조</p></div>
+      <div><em class="ai">AI</em><b>설계도·대본</b><p>질문 → 막힘 → 발상의 전환 순서</p></div>
+      <div><em class="me">나</em><b>목소리</b><p>숫자를 한글로 풀어 쓴 녹음용 대본</p></div>
+      <div><em class="pg">프로그램</em><b>화면 만들기</b><p>Remotion 코드로 그림과 자막 배치</p></div>
+      <div><em class="me">나</em><b>보고 고치기</b><p>“2분 20초 음성이 끊겨”처럼 시각으로</p></div>
+    </div>
+    <div class="grid2 gap">
+      <div class="card"><h3>화면 자막과 녹음 대본은 다르다</h3>
+        <div class="vs"><div><span>화면 자막</span><p>0.9999999는 ‘1 빼기 천만분의 1’이잖아요.</p></div><div><span>녹음 대본</span><p>영 점 구구구구구구구는 ‘일 빼기 천만분의 일’이잖아요.</p></div></div>
+        <p class="note">음성 AI는 긴 숫자를 엉뚱하게 읽을 수 있어서 읽을 소리대로 적습니다.</p></div>
+      <div class="card"><h3>출처 장부가 먼저다</h3><p>로그 영상은 숫자 25개의 근거를 먼저 정리한 뒤 대본을 썼습니다. 이미지도 이용 조건과 표기 문구를 함께 기록했습니다.</p><p class="wow">AI가 쓴 문장은 매끄러워도 틀릴 수 있습니다. 학생에게 보여 줄 숫자는 원전까지 확인합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">직접 해 보기: 모션그래픽은 시간의 함수다</h3>
+    <p class="sub">화면의 모든 그림은 “지금 몇 번째 프레임인가”로 정해집니다. 막대를 움직여 8과 16 사이에 칸이 생기는 장면을 앞뒤로 돌려 보세요.</p>
+    <div class="stage">
+      <canvas id="cv" width="1120" height="400" role="img" aria-label="곱하는 수가 1에 가까울수록 8과 16 사이의 칸이 촘촘해지는 그림"></canvas>
+      <div class="ctrl"><button id="play" type="button">재생</button><input id="fr" type="range" min="0" max="180" value="180" aria-label="프레임"><output id="fo"></output></div>
+    </div>
+    <p class="note">칸의 수는 실제 계산값입니다. 1.0001배씩 곱하면 8에서 16까지 6,931번 곱할 수 있습니다.</p>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">PPT는 한 번에 끝내지 않고 주고받는다</h3>
+    <div class="slides"><img src="media/slide02.jpg" alt="수업에서 만나는 세 장면 슬라이드" loading="lazy"><img src="media/slide09.jpg" alt="32 곱하기 128 질문과 정답 슬라이드" loading="lazy"><img src="media/slide11.jpg" alt="등비와 등차가 로그를 낳았다 슬라이드" loading="lazy"><img src="media/slide21.jpg" alt="227문항 3대 축 그래프 슬라이드" loading="lazy"></div>
+    <div class="pipe">
+      <div><b>발표 원고</b><p>하고 싶은 말을 거칠게 적기</p></div>
+      <div><b>AI 초안</b><p>파이썬 코드로 pptx 생성</p></div>
+      <div><b>내가 수정</b><p>PowerPoint에서 직접 고치기</p></div>
+      <div><b>AI가 이어서</b><p>고친 파일을 읽고 그 위에 작업</p></div>
+      <div><b>영상 연결</b><p>슬라이드를 넘기면 자동 재생</p></div>
+    </div>
+    <p class="wow">발표 전까지 이 과정을 15번 넘게 반복했습니다. 매번 새 이름으로 저장하면 마음에 안 들 때 바로 되돌아갈 수 있습니다.</p>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">이렇게 시켰다</h3>
+    <div class="grid2" data-prompts="media"></div>
+    <div class="check" data-check="media" data-title="3단계 체크" data-items="닮고 싶은 영상 한 편의 구조 적어 보기|숫자마다 출처 붙이기|녹음용 대본을 소리 나는 대로 바꾸기|PPT를 새 이름으로 저장하며 주고받기|PDF로도 저장해 글꼴 깨짐 대비하기"></div>
+  </div>
+</div></section>
+
+<!-- ===== 4 공통 ===== -->
+<section id="common" class="dark"><div class="wrap">
+  <div class="stop">
+    <h2>4. 세 작업에 똑같이 쓴 방법</h2>
+    <p class="sub">영화, 학교 업무, 수학 영상은 전혀 다른 일이지만 AI와 일하는 방식은 같았습니다.</p>
+    <div class="grid3">
+      <div class="card"><h3>기준을 파일로 남긴다</h3><p>대화가 끝나면 AI는 앞 내용을 모릅니다. 규칙은 CLAUDE.md, 한 일은 PROGRESS.md, 결정한 이유는 DECISIONS.md에 적습니다.</p></div>
+      <div class="card"><h3>한 번에 하나만 시킨다</h3><p>여러 개를 섞으면 무엇 때문에 고장 났는지 찾기 어렵습니다. 잘될 때마다 저장해 되돌아갈 자리를 만듭니다.</p></div>
+      <div class="card"><h3>결과는 내가 검산한다</h3><p>대본은 소리 내어 읽고, 추천은 지난 일지와 비교하고, 숫자는 원전과 대조합니다.</p></div>
+    </div>
+    <div class="scroll gap"><table>
+      <tr><th>공통 원리</th><th>영화 리뷰</th><th>결·보강</th><th>영상·PPT</th></tr>
+      <tr><td><b>내가 정한 기준</b></td><td>대사 30%, 나레이션 5,000자</td><td>교체 → 대강 → 자율</td><td>구조는 빌리고 이야기는 내 것</td></tr>
+      <tr><td><b>되돌리기 어려운 지점</b></td><td>목소리 녹음</td><td>시간표 전체 교체</td><td>목소리 녹음</td></tr>
+      <tr><td><b>검산 방법</b></td><td>장면별 재생 속도</td><td>지난 일지 3건</td><td>출처 장부</td></tr>
+    </table></div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">내 첫 프로젝트 시작 문장 만들기</h3>
+    <p class="sub">네 칸을 채우면 Claude Code에 붙여넣을 첫 프롬프트가 완성됩니다. 입력한 내용은 어디에도 전송되지 않습니다.</p>
+    <div class="grid2">
+      <div class="card form">
+        <label>무엇을 만들까<input id="f1" placeholder="예: 동아리 신청 정리 프로그램"></label>
+        <label>누가 쓰나<input id="f2" placeholder="예: 담당 교사 1명, 업무용 PC"></label>
+        <label>가지고 있는 자료<input id="f3" placeholder="예: 신청 명단 엑셀(이름은 번호로 바꿈)"></label>
+        <label>꼭 지킬 규칙<textarea id="f4" rows="3" placeholder="예: 한 동아리 최대 20명, 1지망부터 배정"></textarea></label>
+      </div>
+      <div><div class="pbox tall"><button class="cp" type="button">복사</button><pre id="built"></pre></div></div>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">이 사이트도 같은 방법으로 만들었다</h3>
+    <div class="grid2">
+      <ol class="card num">
+        <li>마음에 드는 사이트 주소와 내 작업 폴더를 AI에게 알려 주기</li>
+        <li>AI가 폴더의 기록을 읽고 index.html 만들기</li>
+        <li>이름, 주소, 학생 사진이 들어갔는지 점검하기</li>
+        <li>GitHub에 공개 저장소를 만들어 파일 올리기</li>
+        <li>Settings → Pages에서 배포 켜기. 1~2분 뒤 주소가 생깁니다</li>
+      </ol>
+      <div data-prompts="site"></div>
+    </div>
+    <div class="check" data-check="common" data-title="마지막 체크" data-items="내가 매주 반복하는 일 하나 고르기|규칙 세 줄 적기|첫 프롬프트 붙여넣기"></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>말로 만드는 교사 제작소 · 문태고등학교 수학과</span><span>화면 구성은 <a href="https://twhorim.github.io/mt-vibe/">바이브코딩 기초 연수</a>를 참고했습니다</span><button id="reset" type="button">체크 초기화</button></div></footer>
+
+<div id="pbar" hidden><button id="prev" type="button" aria-label="이전">←</button><span id="pno"></span><button id="next" type="button" aria-label="다음">→</button><button id="exit" type="button">나가기</button></div>
+<script src="app.js"></script>
+</body>
+</html>
