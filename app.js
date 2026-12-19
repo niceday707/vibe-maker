@@ -79,6 +79,49 @@ CapCut 프로젝트로 만들어 주는 파이썬 프로그램을 만들어줘.`
 - 발표자 노트에 말할 내용과 누적 시간을 넣어줘
 내가 파일을 고쳐서 다시 주면, 고친 부분은 그대로 두고 그 위에서 작업해줘.
 결과는 항상 새 이름으로 저장하고 PDF도 함께 만들어줘.` }],
+  deep2: [{ t: '대본·댓글 분석 맡기기', d: '받은 파일을 올리고 붙여넣으세요', a: `첨부한 영상 대본과 댓글을 분석해 줘.
+1) 이 영상이 많은 공감을 얻은 이유 3가지
+2) 댓글에서 반복되는 반응·질문 TOP 5
+3) 영상 구성(도입–전개–반전–마무리)을 시간대별 표로
+4) 고등학교 ○○ 교사의 관점에서 새로 덧붙일 이야기 3가지`, b: `첨부한 영상 대본(자막)과 인기 댓글을 분석해 줘. 나는 고등학교 ○○ 교사야.
+1) 이 영상이 많은 공감을 얻은 이유 3가지. 근거가 된 대본 문장과 댓글을 함께 인용
+2) 댓글에서 반복되는 반응·질문 TOP 5와 각각의 대략적인 비율
+3) 영상 구성을 표로: 시간 | 구간(도입·전개·반전·마무리) | 화면 | 핵심 문장
+4) 첫 3초에 시청자를 붙잡은 장치가 무엇인지
+5) 내 교과의 관점에서 새로 덧붙일 이야기 3가지 (학생들이 실제로 궁금해할 것 위주)
+대본에 없는 내용을 지어내지 말고, 확실하지 않으면 [확인 필요]로 표시해 줘.` }],
+  deep3: [{ t: '60초 대본을 표로 받기', d: '분석한 대화창에서 이어서 붙여넣으세요', a: `분석한 영상의 구조를 80% 따르고, 내 관점 20%를 넣어 60초 숏폼 대본을 써 줘.
+내 관점: ______
+형식: 장면 번호 | 화면 자막 | 녹음 대본 | 화면에 보일 것 (표)
+조건: 첫 3초는 질문, 녹음 대본 350자 안팎, 숫자는 읽는 소리로`, b: `분석한 영상의 구조를 80% 따르고, 내 관점 20%를 넣어 60초 숏폼 대본을 써 줘.
+- 내 관점: ______
+- 보는 사람: 고등학생 (교과 지식이 없어도 이해할 수 있게)
+- 형식: 장면 번호 | 화면 자막(15자 이내) | 녹음 대본 | 화면에 보일 것 | 길이(초) 표
+- 장면 6~8개, 첫 3초는 질문으로 시작, 마지막 장면은 한 줄 결론
+- 녹음 대본은 합계 350자 안팎, 숫자·수식·영어는 읽는 소리대로 한글로
+- 원본 영상의 문장을 그대로 베끼지 말고 구조만 빌려 줘
+표 아래에 '원본에서 빌린 것'과 '내가 더한 것'을 한 줄씩 정리해 줘.` }],
+  deep4: [{ t: '모션그래픽 화면 만들기', d: '대본 표와 레퍼런스 장면 이미지를 함께 넣으세요', a: `아래 대본 표로 60초 모션그래픽 화면을 HTML 한 파일로 만들어 줘.
+- 16:9, 장면마다 '화면 자막'과 '화면에 보일 것'을 애니메이션으로
+- 장면 길이는 표의 길이(초)대로 자동 전환
+- 시작 버튼을 누르면 처음부터 재생, 전체 화면 버튼
+- 스타일: 첨부한 레퍼런스 장면 이미지 느낌으로`, b: `아래 대본 표로 60초 모션그래픽 화면을 HTML 한 파일로 만들어 줘.
+- 화면 비율 16:9, 어떤 창 크기에서도 글자가 화면 밖으로 나가지 않게
+- 장면마다 '화면 자막'을 크게, '화면에 보일 것'은 도형·숫자·아이콘 애니메이션으로
+- 한 장면에 한 가지 생각만. 그림이 먼저 움직이고 글은 짧게
+- 장면 길이는 표의 길이(초)대로 자동 전환, 아래에 얇은 진행 막대
+- 시작 버튼을 누르면 처음부터 재생, 전체 화면 버튼, 녹화할 때는 버튼이 사라지게
+- 스타일: 첨부한 레퍼런스 장면 이미지의 색·글꼴 느낌·배치를 따라 해 줘
+- 외부 파일 없이 이 HTML 하나로 동작하게
+만든 뒤 장면마다 무엇이 움직이는지 표로 짧게 보고해 줘.` }],
+  deep6: [{ t: '내 스타일 지시문(스킬) 만들기', d: 'Gem · ChatGPT 프로젝트 · Claude 프로젝트에 저장하세요', a: `오늘 영상 만든 과정을 다음에도 그대로 쓸 수 있게,
+내 스타일·순서·체크리스트를 담은 지시문으로 정리해 줘.`, b: `오늘 이 대화에서 영상을 만든 과정을 다음에도 그대로 쓸 수 있게 지시문으로 정리해 줘.
+- 나는 누구이고 누구를 위해 만드는지
+- 작업 순서: 자료 분석 → 80/20 대본 표 → 모션그래픽 화면
+- 내 스타일: 색, 글꼴 느낌, 장면 길이, 말투
+- 매번 지킬 규칙과 끝나기 전에 확인할 체크리스트
+- 다음에 내가 "이 링크로 한 편 만들어 줘"라고만 해도 이 순서대로 하라는 문장
+다른 AI에 붙여넣어도 이해할 수 있게 써 줘.` }],
   site: [{ t: '내 자료로 안내 사이트 만들기', d: '이 페이지를 만들 때 쓴 요청을 정리했습니다', a: `[참고 사이트 주소] 같은 스타일로 발표용 사이트를 만들어줘.
 [폴더 이름]에 있는 작업을 어떻게 만들었는지 설명하는 내용이야.
 GitHub Pages에 올릴 수 있게 해줘.`, b: `[참고 사이트 주소] 같은 스타일로 발표용 사이트를 만들어줘.
@@ -263,11 +306,92 @@ ${v(4, '순서, 조건, 예외')}
 }
 [1, 2, 3, 4].forEach(i => $('#f' + i).oninput = build); build();
 
+// ---------- 심화연수: 내 AI 사용 지도 ----------
+function buildMap() {
+  const v = (i, d) => $('#m' + i).value.trim() || d;
+  $('#mapOut').textContent = `나는 고등학교 ${v(0, '○○')}과 교사야. 지금 AI에게 맡기는 일은
+① ${v(1, '____')}
+② ${v(2, '____')}
+③ ${v(3, '____')}
+이야.
+
+각 일을 '10배' 크기로 키운다면 무엇을 통째로 맡길 수 있을지 제안해 줘.
+예상 기간을 30으로 나눈다면 무엇이 걸리는지도 생각해 줘.
+
+그리고 그걸 막는 것을 [진짜 걸림돌 / 옛 습관 / 없는 검사]로 나눠
+표로 정리해 줘. 마지막에 오늘 바로 시작할 일 하나만 추천해 줘.`;
+}
+[0, 1, 2, 3].forEach(i => $('#m' + i).oninput = buildMap); buildMap();
+
+// ---------- 심화연수: 도구 선택 ----------
+const TOOLS = {
+  gemini: { n: 'Gemini', how: '입력창 아래에서 Canvas를 켜고 대본 표와 레퍼런스 이미지를 넣기' },
+  gpt: { n: 'ChatGPT', how: '도구에서 캔버스를 고르고 대본 표와 레퍼런스 이미지를 넣기' },
+  claude: { n: 'Claude', how: '대본 표와 레퍼런스 이미지를 넣으면 오른쪽 아티팩트 창에 화면이 생김' }
+};
+function setTool(k) {
+  if (!TOOLS[k]) k = 'gemini';
+  $$('.tools button').forEach(b => b.setAttribute('aria-checked', b.dataset.tool === k));
+  $('#toolHow').textContent = `${TOOLS[k].n}: ${TOOLS[k].how}`;
+  $('#workForm [name=tool]').value = TOOLS[k].n;
+  store.set('maker-tool', k);
+}
+$$('.tools button').forEach(b => b.onclick = () => setTool(b.dataset.tool));
+setTool(store.get('maker-tool'));
+
+// ---------- 심화연수: 제출과 갤러리 ----------
+// 구글 시트 + Apps Script 웹 앱 주소(…/exec). 비어 있으면 이 브라우저에만 저장하는 연습 모드로 동작한다.
+const GALLERY_URL = '';
+const okUrl = u => /^https?:\/\/\S+$/i.test(u || '');
+const ytId = u => (u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+function workCard(w) {
+  const id = okUrl(w.url) && ytId(w.url);
+  const thumb = id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">` : `<div class="ph">${esc(w.tool || 'AI')}</div>`;
+  const link = okUrl(w.url) ? `<a href="${esc(w.url).replace(/"/g, '&quot;')}" target="_blank" rel="noopener noreferrer">보기 →</a>` : '';
+  return `<article class="work">${thumb}<div><span class="tag">${esc(w.tool || '')}</span><h4>${esc(w.title || '')}</h4><p class="by">${esc(w.nick || '')}${w.school ? ' · ' + esc(w.school) : ''}</p>${w.view ? `<p class="view">“${esc(w.view)}”</p>` : ''}${link}</div></article>`;
+}
+const localWorks = () => { try { return JSON.parse(store.get('maker-works')) || []; } catch { return []; } };
+async function loadGallery() {
+  const box = $('#gallery'), msg = $('#galMsg');
+  if (!GALLERY_URL) {
+    const l = localWorks();
+    msg.textContent = '아직 공유 갤러리가 연결되지 않았습니다. 지금은 이 브라우저에만 저장되는 연습 모드입니다.';
+    box.innerHTML = l.length ? l.map(workCard).join('') : '<p class="empty">제출한 작품이 여기에 보입니다.</p>';
+    return;
+  }
+  msg.textContent = '불러오는 중…';
+  try {
+    const r = await (await fetch(GALLERY_URL)).json();
+    const l = r.list || [];
+    box.innerHTML = l.length ? l.map(workCard).join('') : '<p class="empty">아직 제출된 작품이 없습니다. 첫 작품을 올려 주세요.</p>';
+    msg.textContent = `작품 ${l.length}편`;
+  } catch { msg.textContent = '갤러리를 불러오지 못했습니다. 잠시 뒤 새로 불러오기를 눌러 주세요.'; }
+}
+$('#galLoad').onclick = loadGallery;
+$('#workForm').onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, d = Object.fromEntries(new FormData(f)), msg = $('#formMsg'), btn = $('button', f);
+  Object.keys(d).forEach(k => d[k] = d[k].trim());
+  if (!okUrl(d.url)) { msg.textContent = 'https:// 로 시작하는 링크를 넣어 주세요.'; return; }
+  if (!GALLERY_URL) {
+    store.set('maker-works', JSON.stringify([{ ...d, code: undefined }, ...localWorks()].slice(0, 20)));
+    msg.textContent = '연습 모드: 이 브라우저에만 저장했습니다.'; f.reset(); setTool(store.get('maker-tool')); loadGallery(); return;
+  }
+  btn.disabled = true; msg.textContent = '보내는 중…';
+  try {
+    const r = await (await fetch(GALLERY_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) })).json();
+    if (r.ok) { msg.textContent = '제출했습니다. 갤러리에 곧 보입니다.'; f.reset(); setTool(store.get('maker-tool')); loadGallery(); }
+    else msg.textContent = r.error || '제출하지 못했습니다.';
+  } catch { msg.textContent = '보내지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.'; }
+  btn.disabled = false;
+};
+loadGallery();
+
 // ---------- 체크리스트 ----------
 let done = {};
 try { done = JSON.parse(store.get('maker-check')) || {}; } catch {}
 $$('[data-check]').forEach(b => {
-  b.innerHTML = `<h3>${b.dataset.title}</h3>` + b.dataset.items.split('|').map((t, i) => `<label><input type="checkbox" data-k="${b.dataset.check}${i}"><span>${t}</span></label>`).join('');
+  b.innerHTML = (b.dataset.title ? `<h3>${b.dataset.title}</h3>` : '') + b.dataset.items.split('|').map((t, i) => `<label><input type="checkbox" data-k="${b.dataset.check}${i}"><span>${t}</span></label>`).join('');
 });
 const boxes = $$('.check input');
 function prog() { const p = Math.round(boxes.filter(b => b.checked).length / boxes.length * 100); $('#bar').style.width = p + '%'; $('#pct').textContent = p + '%'; }

@@ -13,7 +13,7 @@
 <nav><div class="wrap">
   <b>교사 제작소</b>
   <div class="links">
-    <a href="#movie">1 영화 리뷰</a><a href="#cover">2 결·보강</a><a href="#media">3 영상·PPT</a><a href="#common">4 공통 원리</a>
+    <a href="#deep" class="hot">★ 심화연수</a><a href="#movie">1 영화 리뷰</a><a href="#cover">2 결·보강</a><a href="#media">3 영상·PPT</a><a href="#common">4 공통 원리</a>
   </div>
   <div class="prog" title="체크한 항목 비율"><span>진행</span><i><span id="bar"></span></i><span id="pct">0%</span></div>
   <button id="presentBtn" class="pill" type="button">발표 모드</button>
@@ -29,8 +29,156 @@
     <a class="node" href="#media"><span class="t">Claude Code + Remotion + Python</span><strong>모션그래픽과 PPT</strong><span>수학 영상 4편과 35장 발표 자료</span><span class="out">mp4 4편 · pptx 1개</span></a>
     <a class="node big" href="#common"><span class="t">세 작업의 공통점</span><strong>규칙 → 한 단계 → 검산</strong><span>주제가 바뀌어도 그대로 쓰는 방법</span><span class="out">내 첫 프로젝트</span></a>
   </div>
+  <a class="deepban" href="#deep"><span>2026. 12. 28. 심화연수</span><strong>AI에게 더 큰 일을 맡기는 법</strong><em>실습 따라 하기 · 작품 제출 →</em></a>
   <p class="note keyhint">발표할 때는 오른쪽 위 <b>발표 모드</b>를 누르고 <kbd>←</kbd> <kbd>→</kbd> 로 넘기세요. <kbd>Esc</kbd> 로 나옵니다.</p>
 </div></div></header>
+
+<!-- ===== 심화연수 ===== -->
+<section id="deep" class="deep"><div class="wrap">
+  <div class="stop">
+    <span class="kick">2026. 12. 28. · 120분 실습 연수</span>
+    <h2>AI에게 <mark>더 큰 일을</mark> 맡기는 법</h2>
+    <p class="sub">모으고, 내 관점으로 다시 쓰고, 영상 한 편으로 내보냅니다. 사례 하나를 끝까지 따라 해서 <b>60초 영상 한 편</b>을 들고 가는 연수입니다.</p>
+    <div class="order">
+      <a href="#d1"><span>STEP 1 · 15분</span><b>내 AI 사용 지도</b><p>맡기는 일을 10배로 키우기</p></a>
+      <a href="#d2"><span>STEP 2 · 25분</span><b>바이럴 자료 수집</b><p>대본과 댓글을 받아 분석</p></a>
+      <a href="#d3"><span>STEP 3 · 15분</span><b>80/20 대본</b><p>60초, 내 관점 20%</p></a>
+      <a href="#d4"><span>STEP 4 · 30분</span><b>60초 영상</b><p>화면 + 목소리 + 녹화</p></a>
+      <a href="#d5" class="last"><span>마지막 15분</span><b>공유와 검산</b><p>갤러리에서 함께 보기</p></a>
+    </div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">내 도구 고르기</h3>
+    <p class="sub">프롬프트는 셋 다 똑같이 씁니다. 고른 도구에 맞춰 아래 안내 문구가 바뀝니다.</p>
+    <div class="tools" role="radiogroup" aria-label="사용할 AI">
+      <button type="button" role="radio" data-tool="gemini"><span>구독 없음</span><b>Gemini</b><p>Canvas로 화면 만들기 · 무료</p></button>
+      <button type="button" role="radio" data-tool="gpt"><span>ChatGPT 유료</span><b>ChatGPT</b><p>캔버스로 화면 만들기</p></button>
+      <button type="button" role="radio" data-tool="claude"><span>Claude 유료</span><b>Claude</b><p>아티팩트로 화면 만들기</p></button>
+    </div>
+    <div class="grid3 gap">
+      <div class="card"><h3>목소리·자막</h3><p>Vrew (무료 버전으로 충분)</p></div>
+      <div class="card"><h3>화면 녹화</h3><p>Windows 캡처 도구 <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd></p></div>
+      <div class="card"><h3>자료 수집</h3><p>수학괴짜 도구, 설치가 막히면 현장 샘플 자료</p></div>
+    </div>
+    <p class="note">메뉴 이름과 위치는 서비스 업데이트에 따라 바뀔 수 있습니다.</p>
+  </div>
+
+  <div class="stop" id="d1">
+    <h3 class="big3">STEP 1. 내 AI 사용 지도, 10배로 키우기</h3>
+    <p class="sub">지금 AI에게 맡기는 일 세 가지를 적으면 프롬프트가 완성됩니다. 입력한 내용은 어디에도 전송되지 않습니다.</p>
+    <div class="grid2">
+      <div class="card form">
+        <label>내 교과<input id="m0" placeholder="예: 국어"></label>
+        <label>지금 맡기는 일 ①<input id="m1" placeholder="예: 가정통신문 초안"></label>
+        <label>지금 맡기는 일 ②<input id="m2" placeholder="예: 세특 문장 다듬기"></label>
+        <label>지금 맡기는 일 ③<input id="m3" placeholder="예: 형성평가 문제 5개 만들기"></label>
+        <div class="kinds"><b>막히는 것 3종류</b><span>진짜 걸림돌</span><span>옛 습관</span><span>없는 검사</span></div>
+      </div>
+      <div><div class="pbox tall"><button class="cp" type="button">복사</button><pre id="mapOut"></pre></div></div>
+    </div>
+    <p class="wow">질문을 바꿔 보세요. “이걸 더 빨리 하려면?” 대신 “예상 기간을 30으로 나누면, 무엇이 걸리지?”</p>
+    <div class="check" data-check="deep1" data-title="STEP 1 체크" data-items="맡기는 일 세 가지 적기|10배로 키운 버전 하나 고르기|막히는 것을 세 종류로 나눠 보기"></div>
+  </div>
+
+  <div class="stop" id="d2">
+    <h3 class="big3">STEP 2. 바이럴 자료 하나를 끝까지 파고들기</h3>
+    <p class="sub">이미 많은 사람이 반응한 영상에서 시작합니다. 내 교과 키워드로 검색해 조회수와 댓글이 많은 영상 하나를 고르세요.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>수학괴짜 수집 도구</h3>
+        <p>유튜브 링크 하나로 영상, 장면 이미지, 대본, 인기 댓글, 화면 글자(OCR)를 한 번에 받습니다.</p>
+        <ol class="num tight">
+          <li>내려받아 압축을 풀고 <b>수학괴짜.bat</b> 더블클릭</li>
+          <li>처음 한 번은 1~5분 설치, 검은 창을 닫지 않기</li>
+          <li>“Windows의 PC 보호” 창: 추가 정보 → 실행</li>
+          <li>링크 붙여넣기 → 추가 → 추출 시작</li>
+        </ol>
+        <p><a class="dl" href="downloads/suhakgoejja.zip" download="수학괴짜.zip">수학괴짜 도구 내려받기 (Windows)</a></p>
+        <p class="note">학교 PC는 설치가 막힐 수 있습니다. 그때는 현장에서 나눠 드리는 샘플 자료로 바로 다음 단계를 진행합니다.</p>
+      </div>
+      <div data-prompts="deep2"></div>
+    </div>
+    <div class="warn"><b>저작권:</b> 받은 영상은 분석과 참고용으로만 씁니다. 원본 장면을 그대로 다시 올리지 않습니다.</div>
+    <div class="check" data-check="deep2" data-title="STEP 2 체크" data-items="바이럴 영상 하나 고르기|대본과 댓글 받기|공감 이유와 반복되는 반응 정리하기"></div>
+  </div>
+
+  <div class="stop" id="d3">
+    <h3 class="big3">STEP 3. 80/20으로 60초 대본 쓰기</h3>
+    <p class="sub">바이럴 영상의 구조는 80% 빌리고, 내 관점 20%를 얹습니다. 대본은 글이 아니라 표로 받아야 다음 단계에 그대로 넣을 수 있습니다.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>화면 자막과 녹음 대본은 다르다</h3>
+        <div class="vs"><div><span>화면 자막</span><p>0.9999999</p></div><div><span>녹음 대본</span><p>영 점 구가 일곱 개</p></div></div>
+        <div class="kinds gap"><span>첫 3초는 질문으로</span><span>장면 6~8개</span><span>녹음 대본 350자 안팎</span></div>
+      </div>
+      <div data-prompts="deep3"></div>
+    </div>
+    <div class="check" data-check="deep3" data-title="STEP 3 체크" data-items="내 관점 한 문장 정하기|대본을 표로 받기|녹음 대본을 소리 내어 읽어 보기"></div>
+  </div>
+
+  <div class="stop" id="d4">
+    <h3 class="big3">STEP 4. 60초 영상 한 편 완성하기</h3>
+    <div class="steps four">
+      <div><em class="ai">AI</em><b>화면 만들기</b><p id="toolHow">대본 표를 넣고 모션그래픽 HTML 만들기</p></div>
+      <div><em class="pg">Vrew</em><b>목소리 입히기</b><p>녹음 대본으로 AI 목소리와 자막</p></div>
+      <div><em class="me">나</em><b>녹화하기</b><p>화면을 전체 화면(F11)으로 재생하고 Win+Shift+R</p></div>
+      <div><em class="me">나</em><b>합치고 제출</b><p>Vrew에서 영상과 목소리를 맞춰 내보내기</p></div>
+    </div>
+    <div class="grid2 gap">
+      <div data-prompts="deep4"></div>
+      <div class="card">
+        <h3>막히면 이렇게</h3>
+        <ul class="plain">
+          <li><b>화면이 마음에 안 든다</b>한 번에 한 가지만 고쳐 달라고 하기</li>
+          <li><b>장면이 너무 빨리 넘어간다</b>“장면마다 최소 6초”처럼 숫자로 말하기</li>
+          <li><b>글자가 화면 밖으로 나간다</b>“16:9 화면 안에 글자가 다 들어오게 확인해 줘”</li>
+          <li><b>빨리 끝났다</b>다른 레퍼런스 스타일로 2편째, 또는 같은 대본을 다른 AI에 넣어 비교</li>
+        </ul>
+      </div>
+    </div>
+    <div class="check" data-check="deep4" data-title="STEP 4 체크" data-items="모션그래픽 화면 만들기|목소리와 자막 입히기|녹화하고 내보내기"></div>
+  </div>
+
+  <div class="stop" id="d5">
+    <h3 class="big3">작품 제출과 갤러리</h3>
+    <p class="sub">영상 링크(유튜브 일부 공개, 구글 드라이브)나 AI 화면의 공유 링크를 올려 주세요. 이 사이트는 공개 페이지이므로 실명 대신 별명을 써도 됩니다.</p>
+    <div class="grid2">
+      <form class="card form" id="workForm">
+        <label>별명<input name="nick" maxlength="20" required placeholder="예: 국어쌤"></label>
+        <label>학교·교과 (선택)<input name="school" maxlength="30" placeholder="예: ○○고 국어"></label>
+        <label>제목<input name="title" maxlength="40" required placeholder="예: 맞춤법, 왜 다들 틀릴까"></label>
+        <label>링크<input name="url" type="url" required placeholder="https://"></label>
+        <label>내 관점 한 줄 (20%)<input name="view" maxlength="80" placeholder="예: 틀리는 이유는 소리 때문이다"></label>
+        <label>참여 코드<input name="code" maxlength="20" autocomplete="off" placeholder="현장에서 안내"></label>
+        <input type="hidden" name="tool">
+        <button class="pill" type="submit">제출하기</button>
+        <p class="note" id="formMsg" aria-live="polite"></p>
+      </form>
+      <div class="card">
+        <h3>우리끼리 체크리스트 (검산)</h3>
+        <div class="check flat" data-check="deep5" data-title="" data-items="첫 3초에 멈춰 보게 하는가|내 관점 20%가 분명히 보이는가|숫자·사실이 맞는가|출처를 밝혔는가"></div>
+        <p class="wow">AI가 만든 것 중 “내가 책임진다”며 내놓을 수 있는 것, 그 숫자가 진짜 속도입니다.</p>
+      </div>
+    </div>
+    <div class="galhead"><h3 class="big3">갤러리</h3><button type="button" id="galLoad" class="pill">새로 불러오기</button></div>
+    <p class="note" id="galMsg"></p>
+    <div class="gallery" id="gallery"></div>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">오늘 작업을 스킬로 남기기</h3>
+    <div class="grid2">
+      <div data-prompts="deep6"></div>
+      <div class="card">
+        <h3>불가능 목록 만들기</h3>
+        <p>AI에게 시켰다가 실패한 일을 적어 두고, 새 모델이 나오면 다시 시켜 봅니다. 불가능해 보였던 일의 상당수는 설명이 부족했던 것입니다.</p>
+        <p class="wow">AI가 어디까지 해 주느냐는, 내가 목표를 얼마나 크게 잡느냐에 달려 있습니다.</p>
+      </div>
+    </div>
+    <div class="check" data-check="deep6" data-title="마무리 체크" data-items="내 스타일 지시문 저장하기|불가능 목록에 한 줄 적기"></div>
+  </div>
+</div></section>
 
 <!-- ===== 1 영화 ===== -->
 <section id="movie"><div class="wrap">
