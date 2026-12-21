@@ -36,117 +36,231 @@
 <!-- ===== 심화연수 ===== -->
 <section id="deep" class="deep"><div class="wrap">
   <div class="stop">
-    <span class="kick">2026. 12. 28. · 120분 실습 연수</span>
+    <span class="kick">2026. 12. 28. · 180분 따라 하기 연수</span>
     <h2>AI에게 <mark>더 큰 일을</mark> 맡기는 법</h2>
-    <p class="sub">모으고, 내 관점으로 다시 쓰고, 영상 한 편으로 내보냅니다. 사례 하나를 끝까지 따라 해서 <b>60초 영상 한 편</b>을 들고 가는 연수입니다.</p>
-    <div class="order">
-      <a href="#d1"><span>STEP 1 · 15분</span><b>내 AI 사용 지도</b><p>맡기는 일을 10배로 키우기</p></a>
-      <a href="#d2"><span>STEP 2 · 25분</span><b>바이럴 자료 수집</b><p>대본과 댓글을 받아 분석</p></a>
-      <a href="#d3"><span>STEP 3 · 15분</span><b>80/20 대본</b><p>60초, 내 관점 20%</p></a>
-      <a href="#d4"><span>STEP 4 · 30분</span><b>60초 영상</b><p>화면 + 목소리 + 녹화</p></a>
-      <a href="#d5" class="last"><span>마지막 15분</span><b>공유와 검산</b><p>갤러리에서 함께 보기</p></a>
+    <p class="sub">처음이셔도 괜찮습니다. 단계마다 <b>① 어디를 누르고 ② 무엇을 붙여 넣는지</b> 순서대로 적어 두었습니다. 회색 상자의 <b>복사</b> 버튼을 누르고, AI 대화창에 <kbd>Ctrl</kbd>+<kbd>V</kbd> 하면 됩니다.</p>
+    <div class="order six">
+      <a href="#d0"><span>실습 0 · 5분</span><b>큰 프로젝트 찾기</b><p>AI에게 더 크게 묻기</p></a>
+      <a href="#d1"><span>실습 1 · 20분</span><b>수집 · 학습</b><p>관심 분야 대본 3~5편</p></a>
+      <a href="#d2"><span>실습 2 · 10분</span><b>숏츠 대본</b><p>내 스타일 가이드로</p></a>
+      <a href="#d3"><span>실습 3 · 40분</span><b>숏츠 완성</b><p>모션그래픽 · 목소리 · 업로드</p></a>
+      <a href="#d4"><span>실습 4 · 35분</span><b>업무 에이전트</b><p>지시서 7칸</p></a>
+      <a href="#d6" class="last"><span>마무리</span><b>업무본부 · 기획서</b><p>다음 주에 이어 가기</p></a>
     </div>
   </div>
 
-  <div class="stop">
-    <h3 class="big3">내 도구 고르기</h3>
-    <p class="sub">프롬프트는 셋 다 똑같이 씁니다. 고른 도구에 맞춰 아래 안내 문구가 바뀝니다.</p>
+  <div class="stop" id="d-start">
+    <h3 class="big3">시작 전에: 내 도구 고르기</h3>
+    <p class="sub">프롬프트는 셋 다 똑같이 씁니다. 하나만 고르면 아래 안내가 그 도구에 맞게 바뀝니다. 구독이 없으면 Gemini로 하시면 됩니다.</p>
     <div class="tools" role="radiogroup" aria-label="사용할 AI">
-      <button type="button" role="radio" data-tool="gemini"><span>구독 없음</span><b>Gemini</b><p>Canvas로 화면 만들기 · 무료</p></button>
-      <button type="button" role="radio" data-tool="gpt"><span>ChatGPT 유료</span><b>ChatGPT</b><p>캔버스로 화면 만들기</p></button>
-      <button type="button" role="radio" data-tool="claude"><span>Claude 유료</span><b>Claude</b><p>아티팩트로 화면 만들기</p></button>
+      <button type="button" role="radio" data-tool="gemini"><span>구독 없음</span><b>Gemini</b><p>gemini.google.com · 무료</p></button>
+      <button type="button" role="radio" data-tool="gpt"><span>ChatGPT 유료</span><b>ChatGPT</b><p>chatgpt.com</p></button>
+      <button type="button" role="radio" data-tool="claude"><span>Claude 유료</span><b>Claude</b><p>claude.ai</p></button>
+    </div>
+    <div class="grid3 gap">
+      <div class="card"><h3>새 대화 열기</h3><p id="toolOpen">왼쪽 위 새 채팅</p></div>
+      <div class="card"><h3>파일 첨부</h3><p id="toolAttach">입력창의 + 버튼 → 파일 업로드</p></div>
+      <div class="card"><h3>화면(HTML) 보기</h3><p id="toolHow">Canvas를 켜고 요청</p></div>
     </div>
     <div class="grid3 gap">
       <div class="card"><h3>목소리·자막</h3><p>Vrew (무료 버전으로 충분)</p></div>
       <div class="card"><h3>화면 녹화</h3><p>Windows 캡처 도구 <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd></p></div>
-      <div class="card"><h3>자료 수집</h3><p>수학괴짜 도구, 설치가 막히면 현장 샘플 자료</p></div>
+      <div class="card"><h3>내려받을 것</h3><p><a href="downloads/teacher-motion-guide.md" download="선생님용_모션그래픽_가이드.md">모션그래픽 가이드</a> · <a href="downloads/suhakgoejja.zip" download="수학괴짜.zip">수학괴짜 수집기</a> · <a href="#d6">기억 파일 양식 3종</a></p></div>
     </div>
-    <p class="note">메뉴 이름과 위치는 서비스 업데이트에 따라 바뀔 수 있습니다.</p>
+    <p class="note">메뉴 이름과 위치는 서비스 업데이트에 따라 조금씩 바뀔 수 있습니다. 실제 학생 이름 · 성적 · 상담 내용은 어떤 실습에도 넣지 않습니다.</p>
   </div>
 
-  <div class="stop" id="d1">
-    <h3 class="big3">STEP 1. 내 AI 사용 지도, 10배로 키우기</h3>
-    <p class="sub">지금 AI에게 맡기는 일 세 가지를 적으면 프롬프트가 완성됩니다. 입력한 내용은 어디에도 전송되지 않습니다.</p>
+  <!-- 실습 0 -->
+  <div class="stop" id="d0">
+    <h3 class="big3">실습 0. AI에게 묻기: 나는 무엇을 더 크게 맡길 수 있나</h3>
+    <p class="sub">지금 AI에게 맡기는 일 세 가지를 칸에 적으면 오른쪽 프롬프트가 완성됩니다. 입력한 내용은 어디에도 전송되지 않습니다.</p>
     <div class="grid2">
       <div class="card form">
         <label>내 교과<input id="m0" placeholder="예: 국어"></label>
-        <label>지금 맡기는 일 ①<input id="m1" placeholder="예: 가정통신문 초안"></label>
+        <label>지금 맡기는 일 ①<input id="m1" placeholder="예: 가정통신문 다듬기"></label>
         <label>지금 맡기는 일 ②<input id="m2" placeholder="예: 세특 문장 다듬기"></label>
         <label>지금 맡기는 일 ③<input id="m3" placeholder="예: 형성평가 문제 5개 만들기"></label>
-        <div class="kinds"><b>막히는 것 3종류</b><span>진짜 걸림돌</span><span>옛 습관</span><span>없는 검사</span></div>
+        <ol class="num tight">
+          <li>세 칸을 채운다 (생각이 안 나면 한 칸만)</li>
+          <li>오른쪽 <b>복사</b> → AI 새 대화에 붙여 넣기 → 보내기</li>
+          <li>AI가 제안한 큰 프로젝트 3개 중 <b>하나에 별표</b></li>
+        </ol>
       </div>
       <div><div class="pbox tall"><button class="cp" type="button">복사</button><pre id="mapOut"></pre></div></div>
     </div>
-    <p class="wow">질문을 바꿔 보세요. “이걸 더 빨리 하려면?” 대신 “예상 기간을 30으로 나누면, 무엇이 걸리지?”</p>
-    <div class="check" data-check="deep1" data-title="STEP 1 체크" data-items="맡기는 일 세 가지 적기|10배로 키운 버전 하나 고르기|막히는 것을 세 종류로 나눠 보기"></div>
+    <p class="wow">여기서 고른 프로젝트가 실습 2 영상의 주제, 실습 4 에이전트의 재료, 마지막 기획서의 주제가 됩니다.</p>
+    <div class="check" data-check="deep0" data-title="실습 0 체크" data-items="맡기는 일 적기|AI가 제안한 큰 프로젝트 3개 받기|하나에 별표"></div>
   </div>
 
-  <div class="stop" id="d2">
-    <h3 class="big3">STEP 2. 바이럴 자료 하나를 끝까지 파고들기</h3>
-    <p class="sub">이미 많은 사람이 반응한 영상에서 시작합니다. 내 교과 키워드로 검색해 조회수와 댓글이 많은 영상 하나를 고르세요.</p>
+  <!-- 실습 1 준비: 크롬 확장 · 아마존강 사례 -->
+  <div class="stop" id="d1a">
+    <h3 class="big3">실습 1 준비. 크롬 확장 설치와 '원문까지 따라가기' 사례</h3>
+    <p class="sub">도구마다 잘하는 일이 다릅니다. <b>Genspark는 찾고, Claude는 뜯어보고, 관점은 내가 더합니다.</b> 크롬 확장은 학교 PC에서도 설치됩니다 (개인 Google 계정으로 크롬에 로그인한 뒤).</p>
     <div class="grid2">
       <div class="card">
-        <h3>수학괴짜 수집 도구</h3>
-        <p>유튜브 링크 하나로 영상, 장면 이미지, 대본, 인기 댓글, 화면 글자(OCR)를 한 번에 받습니다.</p>
+        <h3>크롬 확장 설치 따라 하기</h3>
         <ol class="num tight">
-          <li>내려받아 압축을 풀고 <b>수학괴짜.bat</b> 더블클릭</li>
-          <li>처음 한 번은 1~5분 설치, 검은 창을 닫지 않기</li>
-          <li>“Windows의 PC 보호” 창: 추가 정보 → 실행</li>
-          <li>링크 붙여넣기 → 추가 → 추출 시작</li>
+          <li>크롬 오른쪽 위 프로필에서 <b>개인 Google 계정</b>으로 로그인</li>
+          <li><b>chromewebstore.google.com</b> 접속 → 아래 이름 검색 → <b>Chrome에 추가</b></li>
+          <li>주소창 오른쪽 <b>퍼즐 아이콘</b> → 압정 눌러 고정</li>
         </ol>
-        <p><a class="dl" href="downloads/suhakgoejja.zip" download="수학괴짜.zip">수학괴짜 도구 내려받기 (Windows)</a></p>
-        <p class="note">학교 PC는 설치가 막힐 수 있습니다. 그때는 현장에서 나눠 드리는 샘플 자료로 바로 다음 단계를 진행합니다.</p>
+        <ul class="plain">
+          <li><b>Claude in Chrome</b>보고 있는 유튜브 · 채널 화면을 Claude가 읽고 표로 정리 (Claude 계정 필요)</li>
+          <li><b>vidIQ</b>조회수 · 구독자 대비 성과로 '뜬 영상' 골라내기</li>
+          <li><b>PocketTube</b>구독 채널을 교과 · AI · 영화 폴더로 나눠 보기</li>
+        </ul>
+        <h3 class="gap">사례: 「아마존강에 다리가 없는 이유」</h3>
+        <ol class="num tight">
+          <li><b>유튜브에서 발견</b> 지식 채널 쇼츠 · 조회수 · 댓글 확인 (<a href="https://www.youtube.com/watch?v=mnUq8q04Oxs" target="_blank" rel="noopener">영상</a>)</li>
+          <li><b>Genspark로 원문 찾기</b> genspark.ai에 영상 링크 + 오른쪽 '원문 찾기' 프롬프트 → 원본 기사 · 논문 · 출처 목록</li>
+          <li><b>Claude로 구조 분석</b> 대본 + 원문을 함께 올리고 '구조 벤치마킹' 프롬프트 → 같은 결의 내 대본</li>
+        </ol>
+        <p class="note">한 번에 끝내지 않고 대화로 더 요청해 나가면 원본과 비슷한 결의 결과물이 나옵니다.</p>
+      </div>
+      <div data-prompts="deep1a"></div>
+    </div>
+    <div class="check" data-check="deep1a" data-title="준비 체크" data-items="크롬에 개인 계정 로그인|확장 프로그램 설치 · 고정|관심 분야 영상 3~5편 찜해 두기"></div>
+  </div>
+
+  <!-- 실습 1 -->
+  <div class="stop" id="d1">
+    <h3 class="big3">실습 1. 관심 분야 대본을 AI에게 학습시키기 · 20분</h3>
+    <p class="sub">모으는 건 자료가 아니라 <b>공감</b>입니다. 내가 즐겨 보는 분야에서 반응이 큰 영상 3~5편의 대본을 받아 AI에게 학습시키고, 결과를 <b>'내 스타일 가이드'</b> 한 장으로 남깁니다. 이 가이드가 실습 2 숏츠 대본의 설계도입니다.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>따라 하기</h3>
+        <ol class="num tight">
+          <li><b>영상 고르기 (5분)</b> 관심 분야(교과 · 취미 · 진로 무엇이든)에서 "이렇게 만들고 싶다" 싶은 영상 <b>3~5편</b>. 같은 채널이면 더 좋습니다 (vidIQ · Claude in Chrome으로 조회수 높은 것부터)</li>
+          <li><b>대본·댓글 받기 (5분)</b> 아래 둘 중 하나
+            <ul class="plain">
+              <li><b>A. 수집기 쓰기</b> 수학괴짜.zip 압축 풀기 → <b>수학괴짜.bat</b> 더블클릭 → "PC 보호" 창이 뜨면 추가 정보 → 실행 → 링크를 하나씩 붙여넣고 추가 → 추출 시작 → <b>다운로드\영상추출</b> 폴더 확인</li>
+              <li><b>B. 수집기 없이</b> 설치가 막히면, 영상 링크를 그대로 AI에 붙여 넣는 오른쪽 <b>'링크로 분석'</b> 프롬프트</li>
+            </ul>
+          </li>
+          <li><b>AI에게 학습시키기 (10분)</b> 대본 파일을 모두 첨부 → 오른쪽 <b>'대본 학습 → 내 스타일 가이드'</b> 복사 → 붙여 넣기</li>
+          <li>결과의 <b>내 스타일 가이드</b>를 메모장에 저장 (실습 2에서 첨부 · Gem · 프로젝트에 넣어 두면 다음에도 씀)</li>
+        </ol>
+        <p><a class="dl" href="downloads/suhakgoejja.zip" download="수학괴짜.zip">수학괴짜 수집기 내려받기 (Windows)</a></p>
+      </div>
+      <div data-prompts="deep1"></div>
+    </div>
+    <div class="warn"><b>저작권:</b> 받은 영상은 분석과 참고용으로만 씁니다. 소재가 아니라 구조와 스타일만 빌리고, 원본 장면을 그대로 다시 올리지 않습니다.</div>
+    <div class="check" data-check="deep1" data-title="실습 1 체크" data-items="관심 분야 영상 3~5편 고르기|대본·댓글 받기 (또는 링크로 분석)|내 스타일 가이드 저장"></div>
+  </div>
+
+  <!-- 실습 2 -->
+  <div class="stop" id="d2">
+    <h3 class="big3">실습 2. 학습한 대본으로 60초 숏츠 대본 · 10분</h3>
+    <p class="sub">실습 1의 '내 스타일 가이드'를 80% 따르고, 내 주제 20%를 얹습니다. 대본은 글이 아니라 <b>A롤(말) · B롤(화면) 표</b>로 받아야 실습 3 모션그래픽에 그대로 넣을 수 있습니다.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>따라 하기</h3>
+        <ol class="num tight">
+          <li>실습 1을 한 <b>같은 대화창</b>에서 이어서 합니다 (새 대화라면 '내 스타일 가이드'를 첨부)</li>
+          <li>오른쪽 프롬프트 복사 → <b>내 주제</b> 칸만 고쳐서 보내기 (실습 0에서 별표한 프로젝트도 좋음)</li>
+          <li>표가 나오면 A롤을 <b>소리 내어 한 번</b> 읽어 보기. 어색한 곳은 '고치기' 프롬프트로</li>
+          <li>표 전체를 메모장에 복사해 두기</li>
+        </ol>
+        <h3 class="gap">화면 자막과 녹음 대본은 다르다</h3>
+        <div class="vs"><div><span>화면 자막 (B롤)</span><p>세특 30명</p></div><div><span>녹음 대본 (A롤)</span><p>세특 삼십 명</p></div></div>
+        <div class="kinds gap"><span>첫 3초는 질문</span><span>장면 6~8개</span><span>A롤 350자 안팎</span></div>
       </div>
       <div data-prompts="deep2"></div>
     </div>
-    <div class="warn"><b>저작권:</b> 받은 영상은 분석과 참고용으로만 씁니다. 원본 장면을 그대로 다시 올리지 않습니다.</div>
-    <div class="check" data-check="deep2" data-title="STEP 2 체크" data-items="바이럴 영상 하나 고르기|대본과 댓글 받기|공감 이유와 반복되는 반응 정리하기"></div>
+    <div class="check" data-check="deep2" data-title="실습 2 체크" data-items="A롤·B롤 대본 표 받기|소리 내어 읽고 한 번 고치기|표를 메모장에 복사"></div>
   </div>
 
+  <!-- 실습 3 -->
   <div class="stop" id="d3">
-    <h3 class="big3">STEP 3. 80/20으로 60초 대본 쓰기</h3>
-    <p class="sub">바이럴 영상의 구조는 80% 빌리고, 내 관점 20%를 얹습니다. 대본은 글이 아니라 표로 받아야 다음 단계에 그대로 넣을 수 있습니다.</p>
-    <div class="grid2">
+    <h3 class="big3">실습 3. 숏츠 영상미를 모션그래픽으로 · 40분</h3>
+    <p class="sub">숏츠는 <b>세로 1080x1920</b>입니다. 실사 영상 없이도 움직이는 글자 · 숫자 · 도형으로 영상미를 만듭니다.</p>
+    <div class="steps four">
+      <div><em class="ai">AI</em><b>① 화면 · 20분</b><p>가이드 첨부 + 숏츠 대본 표 → 세로 HTML 화면</p></div>
+      <div><em class="pg">Vrew</em><b>② 목소리 · 5분</b><p>A롤로 AI 목소리 → 장면 길이 맞추기</p></div>
+      <div><em class="me">나</em><b>③ 녹화 · 5분</b><p>F11 전체 화면 → Win+Shift+R</p></div>
+      <div><em class="me">나</em><b>④ 업로드 · 10분</b><p>쇼츠 일부 공개 → 링크 제출</p></div>
+    </div>
+    <div class="grid2 gap">
       <div class="card">
-        <h3>화면 자막과 녹음 대본은 다르다</h3>
-        <div class="vs"><div><span>화면 자막</span><p>0.9999999</p></div><div><span>녹음 대본</span><p>영 점 구가 일곱 개</p></div></div>
-        <div class="kinds gap"><span>첫 3초는 질문으로</span><span>장면 6~8개</span><span>녹음 대본 350자 안팎</span></div>
+        <h3>① 화면 만들기 따라 하기</h3>
+        <ol class="num tight">
+          <li><a href="downloads/teacher-motion-guide.md" download="선생님용_모션그래픽_가이드.md">모션그래픽 가이드</a> 내려받기</li>
+          <li><b>새 대화</b>를 열고 <span id="toolHow2">Canvas 켜기</span></li>
+          <li>가이드 파일 <b>첨부</b> → '화면 만들기' 프롬프트 복사 → 맨 아래에 실습 2 대본 표 붙여 넣기 → 보내기</li>
+          <li>AI가 콘티 표를 먼저 보여 주면 "좋아, 만들어"</li>
+          <li>화면 오른쪽(또는 아래)의 <b>미리보기 / 실행</b> → 시작 버튼으로 재생</li>
+          <li>고칠 것은 <b>2~3개만</b>, '고치기' 프롬프트로 한 번에 하나씩</li>
+        </ol>
+        <h3 class="gap">② 목소리 · ③ 녹화 따라 하기</h3>
+        <ol class="num tight">
+          <li>Vrew → 새로 만들기 → <b>텍스트로 비디오 만들기</b> → A롤만 붙여 넣기 → AI 목소리 고르기</li>
+          <li>장면별 목소리 길이(초)를 적고 '장면 길이 맞추기' 프롬프트로 화면 길이 고치기</li>
+          <li>화면 재생 전 확인: 브라우저 확대 100% · 알림 끄기</li>
+          <li><kbd>F11</kbd> 전체 화면 → <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> → <b>세로 화면 영역만</b> 선택 → 시작 → ▶ 재생 → 끝나면 중지 (소리 없는 화면만 녹화)</li>
+          <li>Vrew에 녹화 영상 불러오기 → 목소리 · 자막과 맞추기 → <b>MP4로 내보내기</b></li>
+        </ol>
       </div>
       <div data-prompts="deep3"></div>
     </div>
-    <div class="check" data-check="deep3" data-title="STEP 3 체크" data-items="내 관점 한 문장 정하기|대본을 표로 받기|녹음 대본을 소리 내어 읽어 보기"></div>
-  </div>
-
-  <div class="stop" id="d4">
-    <h3 class="big3">STEP 4. 60초 영상 한 편 완성하기</h3>
-    <div class="steps four">
-      <div><em class="ai">AI</em><b>화면 만들기</b><p id="toolHow">대본 표를 넣고 모션그래픽 HTML 만들기</p></div>
-      <div><em class="pg">Vrew</em><b>목소리 입히기</b><p>녹음 대본으로 AI 목소리와 자막</p></div>
-      <div><em class="me">나</em><b>녹화하기</b><p>화면을 전체 화면(F11)으로 재생하고 Win+Shift+R</p></div>
-      <div><em class="me">나</em><b>합치고 제출</b><p>Vrew에서 영상과 목소리를 맞춰 내보내기</p></div>
-    </div>
     <div class="grid2 gap">
-      <div data-prompts="deep4"></div>
+      <div class="card">
+        <h3>④ 쇼츠 업로드 따라 하기</h3>
+        <ol class="num tight">
+          <li><b>개인 Google 계정</b>으로 studio.youtube.com (학교 계정은 막힐 수 있음). 채널이 없으면 처음 한 번 만들기</li>
+          <li>오른쪽 위 <b>만들기 → 동영상 업로드</b> → MP4 선택. <b>세로 · 3분 이하</b>면 자동으로 Shorts가 됩니다</li>
+          <li>제목 · 설명란은 오른쪽 '업로드 정보' 프롬프트 결과를 붙여 넣기</li>
+          <li>시청자층: 아동용 아님 · 실제처럼 보이는 합성 장면이면 '변경된 콘텐츠' 예</li>
+          <li>공개 범위: <b>일부 공개</b> → 저장 → 링크 복사 → 아래 <a href="#d5">작품 제출</a></li>
+        </ol>
+        <div class="warn">학생 얼굴 · 이름 · 목소리 금지 · 남의 영상 장면과 음악은 쓰지 않기 (구조만 빌림)</div>
+      </div>
       <div class="card">
         <h3>막히면 이렇게</h3>
         <ul class="plain">
-          <li><b>화면이 마음에 안 든다</b>한 번에 한 가지만 고쳐 달라고 하기</li>
-          <li><b>장면이 너무 빨리 넘어간다</b>“장면마다 최소 6초”처럼 숫자로 말하기</li>
-          <li><b>글자가 화면 밖으로 나간다</b>“16:9 화면 안에 글자가 다 들어오게 확인해 줘”</li>
-          <li><b>빨리 끝났다</b>다른 레퍼런스 스타일로 2편째, 또는 같은 대본을 다른 AI에 넣어 비교</li>
+          <li><b>화면이 안 보인다</b>대화창에서 '미리보기' 또는 '실행' 버튼을 찾거나, "Canvas로 다시 열어 줘"</li>
+          <li><b>마음에 안 든다</b>한 번에 한 가지만 고쳐 달라고 하기. 마음에 드는 장면은 "3·4번 장면은 잠그고"</li>
+          <li><b>장면이 너무 빨리 넘어간다</b>"장면마다 최소 6초"처럼 숫자로 말하기</li>
+          <li><b>글자가 화면 밖으로 나간다</b>"세로 1080x1920 안에 글자가 다 들어오게 확인해 줘"</li>
+          <li><b>Vrew가 설치 안 된다</b>녹화만 하고, 목소리는 휴대전화로 직접 녹음해도 됩니다</li>
+          <li><b>유튜브 업로드가 막힌다</b>MP4를 구글 드라이브에 올리고 '링크가 있는 모든 사용자' 공유 링크를 제출</li>
+          <li><b>빨리 끝났다</b>같은 대본을 다른 AI에 넣어 비교, 또는 가로(1920x1080) 버전으로 한 편 더</li>
         </ul>
       </div>
     </div>
-    <div class="check" data-check="deep4" data-title="STEP 4 체크" data-items="모션그래픽 화면 만들기|목소리와 자막 입히기|녹화하고 내보내기"></div>
+    <div class="check" data-check="deep3" data-title="실습 3 체크" data-items="세로 모션그래픽 화면 만들기|목소리 입히고 장면 길이 맞추기|녹화해서 MP4로 내보내기|쇼츠 일부 공개로 올리기"></div>
   </div>
 
+  <!-- 실습 4 -->
+  <div class="stop" id="d4">
+    <h3 class="big3">실습 4. 나만의 업무 에이전트 만들기 · 35분</h3>
+    <p class="sub">코딩은 하지 않습니다. <b>업무 규칙을 글로 쓰는 것(업무 지시서)</b>이 에이전트의 전부입니다. 지시서를 저장해 두면 다음부터는 "이번 주 것 해 줘" 한 문장이면 됩니다.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>따라 하기</h3>
+        <ol class="num tight">
+          <li><b>업무 하나 고르기 (3분)</b> 자주 · 오래 걸리고 · 규칙과 양식이 있는 일 (예: 가정통신문, 수행평가 피드백, 회의록 정리, 설문 결과 보고, 공문 처리)</li>
+          <li><b>AI 인터뷰 (10분)</b> '지시서 인터뷰' 프롬프트에서 ○○만 바꿔 보내기 → AI가 묻는 것에 하나씩 답하기</li>
+          <li><b>저장 (3분)</b> <span id="toolSave">Gem 만들기 → 안내에 붙여 넣기</span></li>
+          <li><b>3번 돌리고 검산 (9분)</b> 저장한 곳에서 '가상 자료로 시험' 프롬프트 → 그대로 쓸 수 있었던 횟수를 세고, 틀린 이유는 '규칙 한 줄 더하기'로</li>
+          <li><b>내 학교 양식으로 한 번 더 (10분)</b> 개인정보를 뺀 실제 양식을 붙여 넣어 진짜 업무로</li>
+        </ol>
+        <h3 class="gap">업무 지시서 7칸</h3>
+        <div class="kinds"><span>역할</span><span>입력</span><span>순서</span><span>규칙</span><span>출력 양식</span><span>하지 말 것</span><span>검산 기준</span></div>
+      </div>
+      <div data-prompts="deep4"></div>
+    </div>
+    <div class="warn"><b>실제 학생 개인정보 금지:</b> 이름 · 성적 · 상담 내용은 넣지 않고 가상 자료로 연습합니다. 최종 판단과 책임 서명은 사람에게 남깁니다.</div>
+    <div class="check" data-check="deep4" data-title="실습 4 체크" data-items="업무 하나 고르기|지시서 7칸 완성|Gem · 프로젝트에 저장|가상 자료로 3번 돌리고 검산|규칙 한 줄 추가"></div>
+  </div>
+
+  <!-- 제출 -->
   <div class="stop" id="d5">
     <h3 class="big3">작품 제출과 갤러리</h3>
-    <p class="sub">영상 링크(유튜브 일부 공개, 구글 드라이브)나 AI 화면의 공유 링크를 올려 주세요. 이 사이트는 공개 페이지이므로 실명 대신 별명을 써도 됩니다.</p>
+    <p class="sub">유튜브 일부 공개 링크나 AI 화면의 공유 링크를 올려 주세요. 공개 페이지이므로 실명 대신 별명을 써도 됩니다.</p>
     <div class="grid2">
       <form class="card form" id="workForm">
         <label>별명<input name="nick" maxlength="20" required placeholder="예: 국어쌤"></label>
-        <label>학교·교과 (선택)<input name="school" maxlength="30" placeholder="예: ○○고 국어"></label>
+        <label>교과 (선택)<input name="school" maxlength="30" placeholder="예: 국어"></label>
         <label>제목<input name="title" maxlength="40" required placeholder="예: 맞춤법, 왜 다들 틀릴까"></label>
         <label>링크<input name="url" type="url" required placeholder="https://"></label>
         <label>내 관점 한 줄 (20%)<input name="view" maxlength="80" placeholder="예: 틀리는 이유는 소리 때문이다"></label>
@@ -157,8 +271,8 @@
       </form>
       <div class="card">
         <h3>우리끼리 체크리스트 (검산)</h3>
-        <div class="check flat" data-check="deep5" data-title="" data-items="첫 3초에 멈춰 보게 하는가|내 관점 20%가 분명히 보이는가|숫자·사실이 맞는가|출처를 밝혔는가"></div>
-        <p class="wow">AI가 만든 것 중 “내가 책임진다”며 내놓을 수 있는 것, 그 숫자가 진짜 속도입니다.</p>
+        <div class="check flat" data-check="deep5" data-title="" data-items="영상: 첫 3초에 멈춰 보게 하는가|영상: 레퍼런스 구조 위에 내 이야기가 보이는가|영상: 숫자 · 사실이 맞는가, 출처를 밝혔는가|에이전트: 3번 중 몇 번 그대로 쓸 수 있었나"></div>
+        <p class="wow">'좋다 / 별로'가 아니라 이 체크리스트로 한 줄 피드백을 남겨 주세요.</p>
       </div>
     </div>
     <div class="galhead"><h3 class="big3">갤러리</h3><button type="button" id="galLoad" class="pill">새로 불러오기</button></div>
@@ -166,17 +280,60 @@
     <div class="gallery" id="gallery"></div>
   </div>
 
-  <div class="stop">
-    <h3 class="big3">오늘 작업을 스킬로 남기기</h3>
+  <!-- 업무본부 · 마무리 -->
+  <div class="stop" id="d6">
+    <h3 class="big3">더 나아가기: 내 업무본부 시작하기</h3>
+    <p class="sub">AI에게 일을 시키는 게 아니라, AI가 일할 사무실을 차려 줍니다. 뼈대는 파일 세 개(<b>업무지도 · 작업일지 · 공통 규칙</b>)이고, 실습 4의 지시서가 첫 번째 스킬이 됩니다. 도구가 달라도 구조는 같습니다.</p>
     <div class="grid2">
-      <div data-prompts="deep6"></div>
       <div class="card">
-        <h3>불가능 목록 만들기</h3>
+        <h3>따라 하기 (오늘 1~3, 다음 주 4~5)</h3>
+        <ol class="num tight">
+          <li><b>업무지도</b> '업무지도 만들기' 프롬프트 → AI 질문에 답하기 → 표를 문서로 저장</li>
+          <li><b>공통 규칙</b> '공통 규칙 만들기' 프롬프트 맨 아래에 업무지도 붙여 넣기 → 결과를 <span id="toolSave2">Gem 안내</span>에 붙여 넣기</li>
+          <li><b>첫 스킬</b> 실습 4 지시서와 업무지도를 같은 Gem · 프로젝트에 함께 저장</li>
+          <li><b>작업일지</b> 구글 드라이브에 문서 하나 만들고, 일이 끝날 때마다 '일지 한 줄' 프롬프트</li>
+          <li><b>폴더 · 휴대폰 연결 (원하는 분)</b> Claude Code · Codex · Gemini CLI 같은 도구로 폴더를 통째로 맡기기 → '폴더 세팅' 프롬프트</li>
+        </ol>
+        <table class="mini">
+          <tr><th>업무본부</th><th>Claude</th><th>ChatGPT</th><th>Gemini</th></tr>
+          <tr><td>공통 규칙</td><td>프로젝트 지침</td><td>프로젝트 지침</td><td>Gem 안내</td></tr>
+          <tr><td>지도 · 일지</td><td>프로젝트 파일</td><td>프로젝트 파일</td><td>Gem 지식 파일</td></tr>
+          <tr><td>스킬</td><td>스킬</td><td>GPTs</td><td>Gem 여러 개</td></tr>
+          <tr><td>폴더 작업</td><td>Claude Code</td><td>Codex</td><td>Gemini CLI</td></tr>
+        </table>
+      </div>
+      <div data-prompts="hq"></div>
+    </div>
+    <h3 class="big3 gap">계정이 바뀌어도 맥락이 남는 세 파일</h3>
+    <p class="sub">업무본부가 '업무 전체의 지도'라면, 이 세 파일은 '프로젝트 하나의 기억'입니다. 프로젝트 폴더(또는 Gem · 프로젝트 파일)에 넣어 두면 다른 컴퓨터 · 다른 계정의 AI도 이 파일부터 읽고 이어서 일합니다.</p>
+    <div class="grid3">
+      <div class="card"><h3>CLAUDE.md</h3><p>공통 규칙 · 지침서. 어느 컴퓨터 · 계정이든 AI가 가장 먼저 읽는 규칙</p><p><a class="dl" href="downloads/CLAUDE.md" download="CLAUDE.md">양식 내려받기</a></p></div>
+      <div class="card"><h3>PROGRESS.md</h3><p>어디까지 했나. 날짜별 요청 · 완료 · 남은 일 → 다음 세션이 그대로 이어받음</p><p><a class="dl" href="downloads/PROGRESS.md" download="PROGRESS.md">양식 내려받기</a></p></div>
+      <div class="card"><h3>DECISIONS.md</h3><p>왜 그렇게 정했나. 바꾼 결정과 이유 → 같은 고민을 되풀이하지 않음</p><p><a class="dl" href="downloads/DECISIONS.md" download="DECISIONS.md">양식 내려받기</a></p></div>
+    </div>
+    <p class="note">ChatGPT · Gemini를 쓰면 파일 이름만 다를 뿐(AGENTS.md · GEMINI.md, 또는 프로젝트 지침 칸) 구조는 같습니다. 이 사이트도 세 파일로 만들었습니다.</p>
+  </div>
+
+  <div class="stop">
+    <h3 class="big3">마무리: 다음 주에 맡길 큰 프로젝트 한 장</h3>
+    <div class="grid2">
+      <div data-prompts="end"></div>
+      <div class="card">
+        <h3>큰 프로젝트 기획서 6칸</h3>
+        <ol class="num tight">
+          <li>프로젝트 이름</li>
+          <li>지금 방식과 걸리는 시간</li>
+          <li>AI가 할 일 / 내가 할 일</li>
+          <li>좋은 결과의 기준 3가지 (검산)</li>
+          <li>막히는 것: 걸림돌 · 습관 · 없는 검사</li>
+          <li>다음 주 월요일에 할 첫 단계 하나</li>
+        </ol>
+        <h3 class="gap">불가능 목록 만들기</h3>
         <p>AI에게 시켰다가 실패한 일을 적어 두고, 새 모델이 나오면 다시 시켜 봅니다. 불가능해 보였던 일의 상당수는 설명이 부족했던 것입니다.</p>
         <p class="wow">AI가 어디까지 해 주느냐는, 내가 목표를 얼마나 크게 잡느냐에 달려 있습니다.</p>
       </div>
     </div>
-    <div class="check" data-check="deep6" data-title="마무리 체크" data-items="내 스타일 지시문 저장하기|불가능 목록에 한 줄 적기"></div>
+    <div class="check" data-check="deep6" data-title="마무리 체크" data-items="업무지도 만들기|공통 규칙 저장|기획서 6칸 채우기|내 스타일 지시문 저장"></div>
   </div>
 </div></section>
 
@@ -436,7 +593,7 @@
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>말로 만드는 교사 제작소 · 문태고등학교 수학과</span><span>화면 구성은 <a href="https://twhorim.github.io/mt-vibe/">바이브코딩 기초 연수</a>를 참고했습니다</span><button id="reset" type="button">체크 초기화</button></div></footer>
+<footer><div class="wrap"><span>말로 만드는 교사 제작소</span><span>화면 구성은 <a href="https://twhorim.github.io/mt-vibe/">바이브코딩 기초 연수</a>를 참고했습니다</span><button id="reset" type="button">체크 초기화</button></div></footer>
 
 <div id="pbar" hidden><button id="prev" type="button" aria-label="이전">←</button><span id="pno"></span><button id="next" type="button" aria-label="다음">→</button><button id="exit" type="button">나가기</button></div>
 <script src="app.js"></script>
