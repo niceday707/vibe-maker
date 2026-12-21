@@ -43,7 +43,7 @@
       <a href="#d0"><span>실습 0 · 5분</span><b>큰 프로젝트 찾기</b><p>AI에게 더 크게 묻기</p></a>
       <a href="#d1"><span>실습 1 · 20분</span><b>수집 · 학습</b><p>관심 분야 대본 3~5편</p></a>
       <a href="#d2"><span>실습 2 · 15분</span><b>숏츠 대본</b><p>댓글 관점 + 영상 2편</p></a>
-      <a href="#d3"><span>실습 3 · 40분</span><b>숏츠 완성</b><p>모션그래픽 · 목소리 · 업로드</p></a>
+      <a href="#d3"><span>실습 3 · 40분</span><b>숏츠 완성</b><p>목소리 · 모션그래픽 · 영상 저장</p></a>
       <a href="#d4"><span>실습 4 · 35분</span><b>업무 에이전트</b><p>지시서 7칸</p></a>
       <a href="#d6" class="last"><span>마무리</span><b>업무본부 · 기획서</b><p>다음 주에 이어 가기</p></a>
     </div>
@@ -63,8 +63,8 @@
       <div class="card"><h3>화면(HTML) 보기</h3><p id="toolHow">Canvas를 켜고 요청</p></div>
     </div>
     <div class="grid3 gap">
-      <div class="card"><h3>목소리·자막</h3><p>Vrew (무료 버전으로 충분)</p></div>
-      <div class="card"><h3>화면 녹화</h3><p>Windows 캡처 도구 <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd></p></div>
+      <div class="card"><h3>목소리</h3><p>일레븐랩스 또는 Vrew (무료) → mp3 파일</p></div>
+      <div class="card"><h3>영상 저장</h3><p>모션그래픽 HTML의 <b>[영상 저장]</b> 버튼 (크롬). 화면 녹화는 하지 않습니다</p></div>
       <div class="card"><h3>내려받을 것</h3><p><a href="downloads/teacher-motion-guide.md" download="선생님용_모션그래픽_가이드.md">모션그래픽 가이드</a> · <a href="downloads/suhakgoejja.zip" download="수학괴짜.zip">수학괴짜 수집기</a> · <a href="#d6">기억 파일 양식 3종</a></p></div>
     </div>
     <p class="note">메뉴 이름과 위치는 서비스 업데이트에 따라 조금씩 바뀔 수 있습니다. 실제 학생 이름 · 성적 · 상담 내용은 어떤 실습에도 넣지 않습니다.</p>
@@ -180,8 +180,12 @@
         <h3 class="gap">A와 B를 잇는 네 가지 방법</h3>
         <div class="kinds"><span>질문 → 답</span><span>주장 → 반론</span><span>사례 → 원리</span><span>그때 → 지금</span></div>
         <p class="note">예) 영상 A "아마존강에 다리가 없는 이유" · 댓글 "그럼 사람들은 어떻게 건너요?" → 영상 B "강 위의 배 버스" → 질문 → 답으로 잇기</p>
-        <h3 class="gap">화면 자막과 녹음 대본은 다르다</h3>
-        <div class="vs"><div><span>화면 자막 (B롤)</span><p>세특 30명</p></div><div><span>녹음 대본 (A롤)</span><p>세특 삼십 명</p></div></div>
+        <h3 class="gap">실제 로그 숏츠: 자막이 A롤, 화면이 B롤</h3>
+        <div class="rolls">
+          <figure><img src="media/roll1.jpg" alt="로그 숏츠 장면: 질문 자막 '곱셈을 어떻게 없애요?'와 캐릭터, 숫자" loading="lazy"><figcaption>[질] 곱셈을 어떻게 없애요?<span>B롤 · 캐릭터 + 숫자</span></figcaption></figure>
+          <figure><img src="media/roll2.jpg" alt="로그 숏츠 장면: '슈티펠이 책에 실은 표예요' 자막과 모션그래픽 표" loading="lazy"><figcaption>[나] 슈티펠이 책에 실은 표예요.<span>B롤 · 모션그래픽 표</span></figcaption></figure>
+          <figure><img src="media/roll3.jpg" alt="로그 숏츠 장면: 옛 책 사진과 '곱셈을 없애는 표를 곱셈 없이 만든 거예요' 자막" loading="lazy"><figcaption>[나] 곱셈을 없애는 표를, 곱셈 없이 만든 거예요.<span>B롤 · 옛 책 사진(사료)</span></figcaption></figure>
+        </div>
         <div class="kinds gap"><span>첫 3초는 질문</span><span>장면 6~8개</span><span>A롤 350자 안팎</span></div>
       </div>
       <div data-prompts="deep2"></div>
@@ -192,35 +196,38 @@
 
   <!-- 실습 3 -->
   <div class="stop" id="d3">
-    <h3 class="big3">실습 3. 숏츠 영상미를 모션그래픽으로 · 40분</h3>
-    <p class="sub">숏츠는 <b>세로 1080x1920</b>입니다. 실사 영상 없이도 움직이는 글자 · 숫자 · 도형으로 영상미를 만듭니다.</p>
+    <h3 class="big3">실습 3. 목소리 → 모션그래픽 → 영상 저장 · 40분</h3>
+    <p class="sub">숏츠는 <b>세로 1080x1920</b>입니다. 실사 영상 없이 움직이는 글자 · 숫자 · 도형으로 영상미를 만들고, <b>녹화하지 않고</b> HTML의 [영상 저장] 버튼으로 목소리까지 담긴 MP4를 받습니다. 순서가 중요해요: <b>목소리 먼저, 화면은 그다음.</b></p>
     <div class="steps four">
-      <div><em class="ai">AI</em><b>① 화면 · 20분</b><p>가이드 첨부 + 숏츠 대본 표 → 세로 HTML 화면</p></div>
-      <div><em class="pg">Vrew</em><b>② 목소리 · 5분</b><p>A롤로 AI 목소리 → 장면 길이 맞추기</p></div>
-      <div><em class="me">나</em><b>③ 녹화 · 5분</b><p>F11 전체 화면 → Win+Shift+R</p></div>
+      <div><em class="pg">TTS</em><b>① 목소리 · 5분</b><p>A롤만 붙여 넣기 → mp3 내려받기</p></div>
+      <div><em class="ai">AI</em><b>② 화면 · 20분</b><p>가이드 첨부 + 대본 표 → 세로 HTML</p></div>
+      <div><em class="me">나</em><b>③ 영상 저장 · 5분</b><p>[목소리 불러오기] → [영상 저장] → MP4</p></div>
       <div><em class="me">나</em><b>④ 업로드 · 10분</b><p>쇼츠 일부 공개 → 링크 제출</p></div>
     </div>
     <div class="grid2 gap">
       <div class="card">
-        <h3>① 화면 만들기 따라 하기</h3>
+        <h3>① 목소리 만들기</h3>
+        <ol class="num tight">
+          <li>실습 2 표에서 <b>A롤 열만</b> 복사 (장면 번호 · 화면 설명은 빼기)</li>
+          <li><b>일레븐랩스</b>(elevenlabs.io) → Text to Speech → 붙여 넣기 → 목소리 고르기 → 생성 → <b>mp3 내려받기</b>. [질] · [나] 두 목소리로 하고 싶으면 줄을 나눠 두 번 만들어도 됩니다</li>
+          <li>가입이 막히면 <b>Vrew</b> → 새로 만들기 → 텍스트로 비디오 만들기 → AI 목소리 → <b>오디오만 내보내기</b>. 휴대폰 녹음 mp3도 됩니다</li>
+        </ol>
+        <h3 class="gap">② 화면 만들기</h3>
         <ol class="num tight">
           <li><a href="downloads/teacher-motion-guide.md" download="선생님용_모션그래픽_가이드.md">모션그래픽 가이드</a> 내려받기</li>
           <li><b>새 대화</b>를 열고 <span id="toolHow2">Canvas 켜기</span></li>
-          <li>가이드 파일 <b>첨부</b> → '화면 만들기' 프롬프트 복사 → 맨 아래에 실습 2 대본 표 붙여 넣기 → 보내기</li>
-          <li>AI가 콘티 표를 먼저 보여 주면 "좋아, 만들어"</li>
-          <li>화면 오른쪽(또는 아래)의 <b>미리보기 / 실행</b> → 시작 버튼으로 재생</li>
-          <li>고칠 것은 <b>2~3개만</b>, '고치기' 프롬프트로 한 번에 하나씩</li>
+          <li>가이드 파일 <b>첨부</b> → 오른쪽 '① 숏츠 화면 만들기' 복사 → 맨 아래에 실습 2 대본 표 붙여 넣기 → 보내기</li>
+          <li>AI가 콘티 표를 먼저 보여 주면 "좋아, 만들어" → <b>미리보기 / 실행</b>으로 재생</li>
+          <li>고칠 것은 <b>2~3개만</b>, '② 고치기'로. 마음에 드는 장면은 잠그기</li>
         </ol>
-        <h3 class="gap">② 목소리 · ③ 녹화 따라 하기</h3>
+        <h3 class="gap">③ 영상 저장</h3>
         <ol class="num tight">
-          <li>Vrew → 새로 만들기 → <b>텍스트로 비디오 만들기</b> → A롤만 붙여 넣기 → AI 목소리 고르기</li>
-          <li>장면별 목소리 길이(초)를 적고 '장면 길이 맞추기' 프롬프트로 화면 길이 고치기</li>
-          <li>화면 재생 전 확인: 브라우저 확대 100% · 알림 끄기</li>
-          <li><kbd>F11</kbd> 전체 화면 → <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> → <b>세로 화면 영역만</b> 선택 → 시작 → ▶ 재생 → 끝나면 중지 (소리 없는 화면만 녹화)</li>
-          <li>Vrew에 녹화 영상 불러오기 → 목소리 · 자막과 맞추기 → <b>MP4로 내보내기</b></li>
+          <li>HTML을 <b>내려받아 크롬으로 열기</b> (대화창 미리보기 안에서는 저장이 막힐 수 있음)</li>
+          <li><b>[목소리 불러오기]</b> → ①의 mp3 선택. 장면 길이가 목소리에 맞춰집니다</li>
+          <li><b>[영상 저장]</b> → 처음부터 끝까지 한 번 재생되며 저장 → 다운로드 폴더에 MP4 (안 되는 PC는 webm, 유튜브는 둘 다 올라감)</li>
+          <li>저장한 파일을 열어 <b>소리와 화면이 맞는지</b> 확인</li>
         </ol>
-      </div>
-      <div data-prompts="deep3"></div>
+      </div>      <div data-prompts="deep3"></div>
     </div>
     <div class="grid2 gap">
       <div class="card">
@@ -241,13 +248,15 @@
           <li><b>마음에 안 든다</b>한 번에 한 가지만 고쳐 달라고 하기. 마음에 드는 장면은 "3·4번 장면은 잠그고"</li>
           <li><b>장면이 너무 빨리 넘어간다</b>"장면마다 최소 6초"처럼 숫자로 말하기</li>
           <li><b>글자가 화면 밖으로 나간다</b>"세로 1080x1920 안에 글자가 다 들어오게 확인해 줘"</li>
-          <li><b>Vrew가 설치 안 된다</b>녹화만 하고, 목소리는 휴대전화로 직접 녹음해도 됩니다</li>
+          <li><b>버튼이 없다</b>오른쪽 '③ 목소리 · 영상 저장 버튼 넣기' 프롬프트로 지금 HTML에 두 버튼만 추가</li>
+          <li><b>영상 저장이 안 된다</b>HTML 파일을 내려받아 <b>크롬</b>으로 열고 다시. 그래도 안 되면 "MP4 대신 webm으로 저장해 줘"</li>
+          <li><b>목소리 사이트 가입이 막힌다</b>Vrew 오디오 내보내기나 휴대폰 녹음 mp3를 써도 됩니다</li>
           <li><b>유튜브 업로드가 막힌다</b>MP4를 구글 드라이브에 올리고 '링크가 있는 모든 사용자' 공유 링크를 제출</li>
           <li><b>빨리 끝났다</b>같은 대본을 다른 AI에 넣어 비교, 또는 가로(1920x1080) 버전으로 한 편 더</li>
         </ul>
       </div>
     </div>
-    <div class="check" data-check="deep3" data-title="실습 3 체크" data-items="세로 모션그래픽 화면 만들기|목소리 입히고 장면 길이 맞추기|녹화해서 MP4로 내보내기|쇼츠 일부 공개로 올리기"></div>
+    <div class="check" data-check="deep3" data-title="실습 3 체크" data-items="A롤로 목소리 mp3 만들기|세로 모션그래픽 HTML 만들기|목소리 불러와 영상 저장(MP4)|쇼츠 일부 공개로 올리기"></div>
   </div>
 
   <!-- 실습 4 -->
